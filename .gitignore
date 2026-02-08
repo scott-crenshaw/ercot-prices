@@ -1,0 +1,39 @@
+
+# Secrets (CRITICAL)
+.env
+*.key
+secrets.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Data and outputs
+data/
+output/
+temp/
+cache/
+
+# Notebooks checkpoints
+.ipynb_checkpoints/
