@@ -4,6 +4,8 @@ Logging configuration for ERCOT Price Tracker.
 Provides dual logging to console (INFO) and file (DEBUG).
 Must be imported and initialized before any other modules.
 """
+#adding a comment for git testing
+#adding a second line later
 
 import logging
 import sys
