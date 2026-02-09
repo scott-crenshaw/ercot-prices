@@ -37,3 +37,8 @@ cache/
 
 # Notebooks checkpoints
 .ipynb_checkpoints/
+
+# Documents (reference only, not version controlled)
+*.pdf
+*.docx
+*.xlsx

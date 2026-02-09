@@ -92,7 +92,7 @@ Battery storage profits from price differentials:
 - Rapid changes in fuel mix (thermal ramping)
 - Price spikes across all zones simultaneously
 
-## Data Storage Strategy
+## Data Storage Strategy    
 
 ### SQLite (metadata and queries)
 - Settlement point metadata (names, types, zones)
